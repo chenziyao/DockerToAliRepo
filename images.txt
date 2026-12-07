@@ -1,1 +1,1 @@
-milvusdb/milvus:v2.6.26
+postgres:18.7
